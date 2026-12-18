@@ -34,7 +34,7 @@ Yang dikerjain installer:
 ## 2. Pakai per AI
 | AI | Cara |
 |---|---|
-| **Claude Code** | Buka sesi baru, ketik: `pakai skill clip-studio, bikin episode drama kurir dituduh maling` |
+| **Claude Code** | Buka sesi baru, ketik: `pakai skill clip-studio, bikin episode Jatuhnya Batavia 1942` |
 | **Codex (GPT)** | `codex` di folder project, lalu: `use the clip-studio skill to build ep 29` |
 | **Gemini CLI** | Sama: sebut "clip-studio skill" di prompt (skill dibaca dari `~/.agents/skills` atau `~/.gemini/skills`) |
 | **Cursor / Copilot / Windsurf** | Taruh `PROMPT.md` di rules project, atau sebut path `SKILL.md` |

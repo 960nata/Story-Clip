@@ -1,12 +1,11 @@
 # Story, hook, facts
 
-## What the numbers say (channel snapshot, Dec 2026)
-- Audience: Indonesian, male 13-17, ~100 % from YouTube Search. The Shorts feed does not push yet.
-- The best video (Indonesian, 1:42, conflict hook "Kurir Dituduh Maling HP, CCTV Bongkar Semuanya") got 1.4k of
-  1.8k views, with 48.8 % stayed.
-- The English war shorts (1:50-2:00) got 4-55 views each. The best of them (Hattin) had 42 % stayed and ~13 s
-  average watch.
-- Target **>60 % stayed** before scaling, at **45-60 s**. Indonesian is the main cut, English the second.
+## What works (lessons from producing the shorts)
+- Native-language versions for the channel's main audience beat English versions on a small channel.
+- Short, everyday conflict stories with a clear twist hold viewers better than long documentary-style shorts.
+- ~2-minute shorts lose most viewers in the first seconds. Aim for **45-60 s** and a conflict in second 0-1.
+- Target **>60 % stayed** (YouTube Studio "stayed to watch") before scaling a format. Check your own analytics,
+  since every channel's audience differs.
 
 ## Structure (Ep.28 pattern, ~13 shots of 4-7 s)
 | Beat | Time | Job |

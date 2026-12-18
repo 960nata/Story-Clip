@@ -66,13 +66,13 @@ The installer:
 
 Quick path for one episode:
 ```bash
-bash    scripts/new-episode.sh 29 "Courier Accused"              # script, casting, plan.json, cast.json, brief
+bash    scripts/new-episode.sh 29 "Fall of Batavia"              # script, casting, plan.json, cast.json, brief
 python3 scripts/eleven.py voices --lang id --search storyteller  # free voice search
 python3 scripts/eleven.py tts out-ep29-…/plan.json --cast out-ep29-…/cast.json   # estimate → --yes
 python3 scripts/mix.py out-ep29-…/plan.json                      # mix.mp3 + timeline.json + subs.srt
-node    scripts/cs/stills.mjs --comp Courier29 --count 50        # (in the Remotion project)
-node    scripts/cs/stills.mjs --comp Courier29 --count 20 --triples && python3 scripts/flicker_scan.py <dir>
-bash    scripts/render.sh Courier29 out/Courier29-v1.mp4 --chunks 8
+node    scripts/cs/stills.mjs --comp Batavia29 --count 50        # (in the Remotion project)
+node    scripts/cs/stills.mjs --comp Batavia29 --count 20 --triples && python3 scripts/flicker_scan.py <dir>
+bash    scripts/render.sh Batavia29 out/Batavia29-v1.mp4 --chunks 8
 ```
 
 ## What's inside

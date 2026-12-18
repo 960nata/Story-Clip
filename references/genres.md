@@ -8,7 +8,7 @@ All genres share the pipeline, the mix, the QA and the world-quality rules. They
 - World: realistic period world, gold standard Britain27 + Bloody April. A fact table is mandatory.
 - Length 60–80 s. End: loop to the opening + a one-line moral.
 
-## B. Everyday drama / twist (the channel's best performer: "Kurir Dituduh Maling HP, CCTV Bongkar Semuanya")
+## B. Everyday drama / twist (strong retention format)
 - Hook: an accusation or injustice in the **first sentence** + a visible proof device (CCTV, receipt, phone video).
 - Beats: 0–3 s accusation · 3–20 s pressure (crowd, boss, police) · 20–35 s the victim stays calm or the proof
   appears · 35–50 s the reveal (CCTV replay) · 50–60 s consequence + a one-line moral. Title formula:

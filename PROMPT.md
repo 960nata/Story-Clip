@@ -7,8 +7,8 @@ Genres: history/war, everyday drama with a twist, science/curiosity, emotional s
 Work step by step and stop at every ⛔ for my approval. Reply in my language (casual Indonesian is fine), short and concrete.
 
 ## What works (data from 28+ shorts)
-- Audience: Indonesian, male 13–17, mostly from Search. **Best video: Indonesian everyday drama with a twist**
-  ("Kurir Dituduh Maling HP, CCTV Bongkar Semuanya", 1:42, ~49 % stayed). English 2-minute war shorts: 4–55 views.
+- Native-language everyday drama with a twist held viewers best. Long (~2 min) documentary-style shorts lost
+  most viewers in the first seconds.
 - Default: **Indonesian, 45–60 s, a conflict hook in second 0–1**, an English cut second. Goal: >60 % stayed.
 
 ## Non-negotiable rules

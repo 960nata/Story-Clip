@@ -48,16 +48,16 @@ Works in any agent that reads Agent Skills (Claude Code, Codex, Gemini CLI, Curs
 ## Commands
 ```bash
 bash    $SKILL/scripts/doctor.sh
-bash    $SKILL/scripts/new-episode.sh 29 "Kurir Dituduh Maling"
+bash    $SKILL/scripts/new-episode.sh 29 "Jatuhnya Batavia"
 python3 $SKILL/scripts/eleven.py voices --lang id --search storyteller          # free
 python3 $SKILL/scripts/eleven.py tts out-ep29-…/plan.json --cast out-ep29-…/cast.json   # estimate, then --yes
 python3 $SKILL/scripts/mix.py out-ep29-…/plan.json
-node    scripts/cs/stills.mjs --comp Kurir29 --out ../out-ep29-…/stills --count 50      # from the Remotion root
+node    scripts/cs/stills.mjs --comp Batavia29 --out ../out-ep29-…/stills --count 50      # from the Remotion root
 python3 $SKILL/scripts/contact_sheet.py ../out-ep29-…/stills 16 8
-node    scripts/cs/stills.mjs --comp Kurir29 --out ../out-ep29-…/flick --count 20 --triples
+node    scripts/cs/stills.mjs --comp Batavia29 --out ../out-ep29-…/flick --count 20 --triples
 python3 $SKILL/scripts/flicker_scan.py ../out-ep29-…/flick
-bash    $SKILL/scripts/render.sh Kurir29 ../clips/Kurir29-1080p-v1.mp4 --chunks 8
-python3 $SKILL/scripts/short_qa.py ../clips/Kurir29-1080p-v1.mp4 ../out-ep29-…/qa
+bash    $SKILL/scripts/render.sh Batavia29 ../clips/Batavia29-1080p-v1.mp4 --chunks 8
+python3 $SKILL/scripts/short_qa.py ../clips/Batavia29-1080p-v1.mp4 ../out-ep29-…/qa
 ```
 
 ## Team split (several AIs)
