@@ -6,7 +6,8 @@ license: MIT
 
 # Clip Studio (9:16 animated shorts, Remotion + three.js)
 
-Distilled from 28+ produced shorts. Reference pipeline: Ep.28 Singapore 1942. **Visual gold standard: Ep.27
+Update/extension of `cartoon-3d-short` by Fahni (github.com/fahniazz/claude-shorts-skills), itself based on Mr omi's
+claude-animated-shorts (MIT). Credit them when you share work built on this skill. Distilled from 28+ produced shorts. Reference pipeline: Ep.28 Singapore 1942. **Visual gold standard: Ep.27
 Battle of Britain + Bloody April 1917.** Best-performing format: Indonesian everyday drama with a twist.
 Works in any agent that reads Agent Skills (Claude Code, Codex, Gemini CLI, Cursor). Chat-only models: paste `PROMPT.md`.
 `$SKILL` = this folder. In the Remotion project the helpers live in `scripts/cs/`.

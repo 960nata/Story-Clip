@@ -67,3 +67,6 @@ ikutkan juga folder itu.
 
 ## 6. Follow
 Video hasil Clip Studio: Instagram [@storyclip960](https://www.instagram.com/storyclip960/) · [@clipstory960](https://www.instagram.com/clipstory960/)
+
+## 7. Kredit
+Clip Studio adalah update dari skill `cartoon-3d-short` karya **Fahni** (github.com/fahniazz/claude-shorts-skills), yang aslinya dikembangkan dari *claude-animated-shorts* karya **Mr omi** (github.com/mromidev/claude-animated-shorts). Keduanya berlisensi MIT. Detailnya ada di README.md dan THIRD_PARTY_NOTICES.md.

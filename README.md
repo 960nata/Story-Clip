@@ -4,6 +4,12 @@
 [![Instagram @clipstory960](https://img.shields.io/badge/Instagram-@clipstory960-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/clipstory960/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+> 🙏 **Built on other people's work.** Clip Studio is an update and extension of the
+> [`cartoon-3d-short`](https://github.com/fahniazz/claude-shorts-skills/tree/main/skills/cartoon-3d-short) skill by
+> **Fahni** ([fahniazz/claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills)), which itself started from
+> **Mr omi**'s [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts). It is not an original
+> invention from scratch. See [Credits](#-credits--origin).
+
 > 📲 **See what it makes:** finished shorts are posted on Instagram
 > [@storyclip960](https://www.instagram.com/storyclip960/) and [@clipstory960](https://www.instagram.com/clipstory960/).
 
@@ -98,6 +104,7 @@ Node 18+, Python 3.9+, Chrome (recommended for GPU rendering), and an ElevenLabs
 Skill buat AI agent yang bikin video animasi vertikal 45–100 detik dari nol sampai jadi: naskah, casting, suara,
 dunia 3D, cek kualitas, render, dan judul/deskripsi. Bisa dipakai di Claude Code, Codex, Gemini CLI dan Cursor.
 Buat ChatGPT/Gemini web, cukup paste `PROMPT.md`. Panduan lengkapnya ada di [INSTALL.md](INSTALL.md).
+Skill ini adalah **update/pengembangan** dari skill `cartoon-3d-short` karya **Fahni** (fahniazz), yang aslinya dari **Mr omi**. Kredit lengkapnya ada di bagian Credits.
 Hasil videonya bisa dilihat di Instagram [@storyclip960](https://www.instagram.com/storyclip960/) dan [@clipstory960](https://www.instagram.com/clipstory960/). Follow ya! 🙌
 
 ## 📲 Follow the shorts
@@ -107,7 +114,26 @@ Animated shorts made with this skill (history, everyday drama with a twist, scie
 
 Made something with Clip Studio? Tag us, and we may repost it. ⭐ Star this repo if it helped you.
 
+## 🙏 Credits & origin
+Clip Studio does not claim the ideas below as its own. They come from these projects (all MIT-licensed):
+
+| Project | Author | What Clip Studio uses from it |
+|---|---|---|
+| [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) | **Mr omi** (mromidev) | The original idea: a Claude skill for cartoon 3D shorts in Remotion + three.js, the stills → contact sheet → QA workflow, and the render helpers |
+| [claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills) · `cartoon-3d-short` | **Fahni** (fahniazz) | The extended skill this is an update of: the diorama/paper-cut card style, toon character system, Shorts safe zone, an ElevenLabs request → approve → generate gate, the bundle temp cleanup. **Copied unchanged:** `scripts/short_qa.py`, `scripts/contact_sheet.py`, `scripts/remotion/lib/bundle.mjs`, `scripts/remotion/lib/chrome.mjs` |
+| Shorts animados 3D con Claude (Spanish adaptation) | **Crea con LuisPa** | Studied as a reference. No files are copied |
+
+**What Clip Studio adds on top:** the casting step (characters, a voice catalogue with real ElevenLabs IDs,
+a location library); four genres including the everyday-drama twist format; a one-pass mixer (`mix.py`) that writes
+`timeline.json` + SRT and runs on Remotion's minimal ffmpeg; `eleven.py` for voice, SFX and music with a cost gate;
+the A→B→A flicker detector (`flicker_scan.py`); the world-quality bar distilled from *Battle of Britain* and *Bloody
+April*; a multi-agent installer (Claude, Codex, Gemini CLI, Cursor); and a paste-in prompt for chat models.
+
+Built with [Remotion](https://www.remotion.dev) and [three.js](https://threejs.org). **Remotion has its own license:** it is
+free for individuals and small teams, while companies above the limit need a Remotion company license
+([remotion.dev/license](https://www.remotion.dev/license)). Voices come from the [ElevenLabs](https://elevenlabs.io) voice library under
+ElevenLabs' terms.
+
 ## License
-MIT, see [LICENSE](LICENSE). Some helper scripts are adapted from
-[claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) (MIT, © 2026 Mr omi); see
+MIT, see [LICENSE](LICENSE). Third-party files and their licenses (© 2026 Mr omi, © 2026 Fahni) are listed in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
