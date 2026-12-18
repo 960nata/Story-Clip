@@ -1,0 +1,98 @@
+# 🎬 Clip Studio
+
+**An AI agent skill that makes 45–100 s vertical animated shorts end to end.** It covers the script, casting,
+voice, the 3D world, QA, render and metadata. Built for YouTube Shorts, Reels and TikTok.
+
+Works with **Claude Code, OpenAI Codex, Gemini CLI, Cursor**, and any agent that reads the open
+[Agent Skills](https://agentskills.io) format. Chat-only models (ChatGPT, Gemini web, DeepSeek…) get a single paste-in
+prompt.
+
+> Realistic 3D world + 2D cartoon paper-cut characters, built in code with **Remotion + three.js**.
+> No video generator is needed for the main look.
+
+---
+
+## What it does
+
+| Stage | What the agent does |
+|---|---|
+| 🎯 Hook & script | Genre pick (history/war, everyday-drama twist, science, emotional story), 3 hook options, a shot table with timing, music cues and SFX |
+| 🔎 Fact check | Confirmed / Changed / Unverified table with sources, plus era traps (aircraft, units, dates) |
+| 🎭 Casting | Characters (outfits, silhouettes, expressions), **ElevenLabs voices with real voice IDs**, locations from a reusable set library |
+| 🎙️ Audio | Voice per line, SFX, music, then **one-pass mix** (ducking, -16 LUFS) that outputs `timeline.json` + SRT |
+| 🌍 3D world | Gold-standard recipes for planes, ships, ocean, grass, trees, sky, fog, cities and effects |
+| 🧪 Quality gate | 50-still contact sheets, an **automatic flicker/moiré/z-fighting detector**, and a per-shot score of at least 8/10 |
+| 🎞️ Render | Chunked, resumable Remotion render, then frame-by-frame QA (black, frozen and pop frames, loudness) |
+| 📤 Publish | Title, description and hashtags in the video's language. Nothing is uploaded without your yes |
+
+Every paid step (voice, SFX, music, image/3D generation) shows an estimate first and runs only after you approve it.
+
+## Install
+
+```bash
+git clone https://github.com/<you>/clip-studio.git
+cd clip-studio
+bash install.sh                                   # deps check + link the skill into every agent found
+bash install.sh --project ~/my-shorts --new        # optional: create a Remotion + three.js starter project
+bash scripts/doctor.sh ~/my-shorts                 # all green?
+```
+
+The installer:
+- checks Node 18+, Python 3 (+ pillow, numpy, requests) and ffmpeg (it falls back to the ffmpeg bundled with Remotion)
+- links the skill into `~/.agents/skills`, `~/.claude/skills`, `~/.codex/skills`, `~/.gemini/skills`, `~/.cursor/skills`
+- `--copy` copies the files instead of linking them, and `--uninstall` removes the links
+
+## Use
+
+| Agent | How |
+|---|---|
+| Claude Code | `use the clip-studio skill to make a short about the Fall of Singapore 1942` |
+| Codex / Gemini CLI | the same prompt; the skill is read from `~/.agents/skills` |
+| Cursor / Copilot / Windsurf | add `PROMPT.md` to the project rules |
+| ChatGPT / Gemini web / any chat model | paste [`PROMPT.md`](PROMPT.md) as the first message, Custom Instructions or a Project |
+
+Quick path for one episode:
+```bash
+bash    scripts/new-episode.sh 29 "Courier Accused"              # script, casting, plan.json, cast.json, brief
+python3 scripts/eleven.py voices --lang id --search storyteller  # free voice search
+python3 scripts/eleven.py tts out-ep29-…/plan.json --cast out-ep29-…/cast.json   # estimate → --yes
+python3 scripts/mix.py out-ep29-…/plan.json                      # mix.mp3 + timeline.json + subs.srt
+node    scripts/cs/stills.mjs --comp Courier29 --count 50        # (in the Remotion project)
+node    scripts/cs/stills.mjs --comp Courier29 --count 20 --triples && python3 scripts/flicker_scan.py <dir>
+bash    scripts/render.sh Courier29 out/Courier29-v1.mp4 --chunks 8
+```
+
+## What's inside
+
+```
+SKILL.md          the skill: golden rules, 12-step pipeline, commands, lessons
+PROMPT.md         self-contained prompt for chat-only models
+INSTALL.md        install & usage guide (Bahasa Indonesia)
+install.sh        installer (deps + agent links + Remotion helpers)
+references/       story · genres · characters · voices · locations · world-quality · connectors · audio · visual · render-qa · upload · team
+templates/        script, casting sheet, cast.json, plan.json, brief, title/description, Remotion starter
+scripts/          eleven.py · mix.py · flicker_scan.py · render.sh · new-episode.sh · doctor.sh · contact_sheet.py · short_qa.py · remotion/
+```
+
+## Connectable services
+ElevenLabs (voice, SFX, music, voice design) · Comfy Cloud (concept frames, textures, GLB models) · Poly Haven /
+Kenney / Quaternius (CC0 assets) · Natural Earth (maps) · Figma (thumbnails) · YouTube Data API (scheduled upload).
+API keys go in a local `.env` (git-ignored) and never in the repo.
+
+## Note on the 3D model library
+The references point to a library of procedural three.js models (ocean, warships, WW1/WW2 aircraft, cities, trenches, the
+*Battle of Britain* and *Bloody April* worlds) that lives in the author's Remotion project and is **not included here yet**.
+The recipes in `references/world-quality.md` describe how to rebuild them. `templates/remotion/` is a minimal starter.
+
+## Requirements
+Node 18+, Python 3.9+, Chrome (recommended for GPU rendering), and an ElevenLabs account for voice generation (optional).
+
+## Bahasa Indonesia
+Skill buat AI agent yang bikin video animasi vertikal 45–100 detik dari nol sampai jadi: naskah, casting, suara,
+dunia 3D, cek kualitas, render, dan judul/deskripsi. Bisa dipakai di Claude Code, Codex, Gemini CLI dan Cursor.
+Buat ChatGPT/Gemini web, cukup paste `PROMPT.md`. Panduan lengkapnya ada di [INSTALL.md](INSTALL.md).
+
+## License
+MIT, see [LICENSE](LICENSE). Some helper scripts are adapted from
+[claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) (MIT, © 2026 Mr omi); see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

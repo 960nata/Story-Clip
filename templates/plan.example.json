@@ -1,0 +1,23 @@
+{
+  "fps": 30,
+  "base": ".",
+  "out": "mix.mp3",
+  "timeline": "timeline.json",
+  "srt": "subs.srt",
+  "lead_in": 0.3,
+  "tail": 1.5,
+  "target_lufs": -16,
+  "true_peak": -1.5,
+  "lines": [
+    { "id": "n01", "file": "voice/narr_n01.mp3", "gap": 0.0, "text": "Look at this map. Six months later, almost every color has changed.", "visual": "Paper map, Dec 1941" },
+    { "id": "jp01", "file": "voice/jp_susume.mp3", "gap": 0.3, "speaker": "Japanese officer", "text": "進め！ (Forward!)" },
+    { "id": "n02", "file": "voice/narr_n02.mp3", "gap": 0.4, "text": "December 8th, 1941. Japan attacks Malaya, Hong Kong, and the Philippines.", "visual": "Stamps on three cities" },
+    { "id": "n03", "file": "voice/narr_n03.mp3", "start": 14.0, "text": "Fixed start example: this line begins at exactly 14.0 s.", "subtitle_only": false }
+  ],
+  "sfx": [
+    { "file": "sfx/sfx_intro_paper_static.mp3", "at": 0, "vol": 0.35 },
+    { "file": "sfx/sfx_stamp.mp3", "at": "n02", "offset": 1.2, "vol": 0.4 },
+    { "file": "sfx/sfx_stamp.mp3", "at": "n02", "offset": 2.6, "vol": 0.4 }
+  ],
+  "music": { "file": "music/music_backsound.mp3", "vol": 0.22, "duck": true }
+}

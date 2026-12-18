@@ -1,0 +1,10 @@
+{
+  "model": "eleven_multilingual_v2",
+  "default_settings": { "stability": 0.5, "similarity_boost": 0.75, "style": 0.0 },
+  "speakers": {
+    "narrator": { "voice_id": "oylComjHJMHCmqidJk2u", "name": "George", "outfit": null, "seed": 1101 },
+    "Japanese officer": { "voice_id": "2X3yxuaJlhoZ9Q4YR73k", "name": "Takuto", "outfit": "OFFICER_JP", "seed": 1202,
+                          "settings": { "stability": 0.35 } },
+    "c1": { "voice_id": "ieGhODKew1vq7hk7W2fU", "name": "Didik", "outfit": "PERCIVAL", "seed": 1303 }
+  }
+}
