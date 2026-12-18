@@ -1,5 +1,12 @@
 # 🎬 Clip Studio
 
+[![Instagram @storyclip960](https://img.shields.io/badge/Instagram-@storyclip960-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/storyclip960/)
+[![Instagram @clipstory960](https://img.shields.io/badge/Instagram-@clipstory960-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/clipstory960/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+> 📲 **See what it makes:** finished shorts are posted on Instagram
+> [@storyclip960](https://www.instagram.com/storyclip960/) and [@clipstory960](https://www.instagram.com/clipstory960/).
+
 **An AI agent skill that makes 45–100 s vertical animated shorts end to end.** It covers the script, casting,
 voice, the 3D world, QA, render and metadata. Built for YouTube Shorts, Reels and TikTok.
 
@@ -91,6 +98,14 @@ Node 18+, Python 3.9+, Chrome (recommended for GPU rendering), and an ElevenLabs
 Skill buat AI agent yang bikin video animasi vertikal 45–100 detik dari nol sampai jadi: naskah, casting, suara,
 dunia 3D, cek kualitas, render, dan judul/deskripsi. Bisa dipakai di Claude Code, Codex, Gemini CLI dan Cursor.
 Buat ChatGPT/Gemini web, cukup paste `PROMPT.md`. Panduan lengkapnya ada di [INSTALL.md](INSTALL.md).
+Hasil videonya bisa dilihat di Instagram [@storyclip960](https://www.instagram.com/storyclip960/) dan [@clipstory960](https://www.instagram.com/clipstory960/). Follow ya! 🙌
+
+## 📲 Follow the shorts
+Animated shorts made with this skill (history, everyday drama with a twist, science) are posted on Instagram:
+- **[@storyclip960](https://www.instagram.com/storyclip960/)**
+- **[@clipstory960](https://www.instagram.com/clipstory960/)**
+
+Made something with Clip Studio? Tag us, and we may repost it. ⭐ Star this repo if it helped you.
 
 ## License
 MIT, see [LICENSE](LICENSE). Some helper scripts are adapted from

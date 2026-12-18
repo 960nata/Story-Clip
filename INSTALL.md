@@ -64,3 +64,6 @@ python3 <skill>/scripts/short_qa.py ../clips/Batavia29-1080p-v1.mp4 ../out-ep29-
 Zip folder `clip-studio/`, kirim, terus jalankan `bash install.sh --project <dir> --new` di laptop sana.
 Model 3D andalan (kapal, pesawat, kota) ada di project `remotion-shorts/src/videos/diorama/`. Kalau mau dibawa,
 ikutkan juga folder itu.
+
+## 6. Follow
+Video hasil Clip Studio: Instagram [@storyclip960](https://www.instagram.com/storyclip960/) · [@clipstory960](https://www.instagram.com/clipstory960/)
